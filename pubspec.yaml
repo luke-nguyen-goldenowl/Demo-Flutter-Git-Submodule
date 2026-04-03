@@ -16,6 +16,9 @@ dependencies:
   flutter_localizations:
     sdk: flutter
 
+  test_module:
+    path: modules/test_module
+
   # HELPER
   equatable: ^2.0.7
   logger: ^2.6.1
