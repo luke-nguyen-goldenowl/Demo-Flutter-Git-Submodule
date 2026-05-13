@@ -10,11 +10,13 @@ import 'package:myapp/src/network/domain_manager.dart';
 import 'package:myapp/src/router/router.dart';
 import 'package:myapp/src/services/remote_config/remote_config_service.dart';
 import 'package:myapp/src/services/user_prefs.dart';
+import 'package:test_module/utils.dart';
 
 import 'features/common/app_bloc/bloc_observer.dart';
 import 'services/firebase_message.dart';
 
 Future initializeApp({String? name, FirebaseOptions? firebaseOptions}) async {
+  final name = Utils.parameterName;
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
